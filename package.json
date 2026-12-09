@@ -11,20 +11,20 @@
   },
   "keywords": [],
   "devDependencies": {
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0"
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0"
   },
   "author": "",
   "license": "UNLICENSED",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.28.0",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "^26.14.0",
+      "version": "^26.15.0",
       "onFail": "download"
     }
   }
