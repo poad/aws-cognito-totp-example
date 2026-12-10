@@ -13,11 +13,11 @@
     "lint-fix": "oxlint --fix ."
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitest/eslint-plugin": "^1.6.28",
-    "aws-cdk": "^2.1149.0",
+    "aws-cdk": "^2.1150.0",
     "dotenv": "^18.0.10",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
