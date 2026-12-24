@@ -28,6 +28,6 @@
     "@vitejs/plugin-react-swc": "^4.3.3",
     "globals": "^17.15.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   }
 }
