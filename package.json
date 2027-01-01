@@ -11,15 +11,15 @@
   },
   "keywords": [],
   "devDependencies": {
-    "oxfmt": "^0.84.0",
-    "oxlint": "^1.99.0"
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0"
   },
   "author": "",
   "license": "UNLICENSED",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "onFail": "download"
     },
     "runtime": {

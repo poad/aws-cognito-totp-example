@@ -16,17 +16,17 @@
     "@types/aws-lambda": "^8.10.166",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.1.2",
-    "@vitest/eslint-plugin": "^1.6.28",
-    "aws-cdk": "^2.1152.0",
+    "@vitest/eslint-plugin": "^1.6.30",
+    "aws-cdk": "^2.1153.0",
     "dotenv": "^18.0.10",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vite": "^8.4.6",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.279.0",
+    "aws-cdk-lib": "^2.280.1",
     "constructs": "^10.8.1",
     "uuid": "^14.0.3"
   }
